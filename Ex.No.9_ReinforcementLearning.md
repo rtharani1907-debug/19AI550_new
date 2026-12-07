@@ -158,10 +158,10 @@ behaviors:
     time_horizon: 64
     summary_freq: 10000
 ### Output:
-
+<img width="1453" height="478" alt="9 s" src="https://github.com/user-attachments/assets/41372041-6357-40fd-899f-73dd22382371" />
 <img width="728" height="661" alt="Screenshot 2026-11-30 181948" src="https://github.com/user-attachments/assets/81c60cf8-d199-4ba5-9fbc-c5c72cf4d87a" />
 <img width="718" height="650" alt="Screenshot 2026-11-30 182002" src="https://github.com/user-attachments/assets/4a37f4fd-9cb6-470c-8cb9-cfb474d61230" />
-<img width="1453" height="478" alt="9 s" src="https://github.com/user-attachments/assets/41372041-6357-40fd-899f-73dd22382371" />
+
 
 ### Result:
 Thus the AI character was trained using reinforcement learning.
